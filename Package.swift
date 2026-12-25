@@ -15,13 +15,13 @@ let package = Package(
         .library(name: "SMPTE ST", targets: ["SMPTE ST"])
     ],
     dependencies: [
-        .package(url: "https://github.com/rule-codes/smpte", branch: "main")
+        .package(url: "https://github.com/rule-codes/smpte-publications", branch: "main")
     ],
     targets: [
         .target(
             name: "SMPTE ST",
             dependencies: [
-                .product(name: "SMPTE", package: "smpte")
+                .product(name: "SMPTE", package: "smpte-publications")
             ]
         ),
         .testTarget(
