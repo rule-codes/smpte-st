@@ -1,5 +1,5 @@
 public import SMPTE
 
 extension SMPTE {
-    @frozen public enum ST {}
+    public enum ST {}
 }
